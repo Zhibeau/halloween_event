@@ -1,0 +1,16 @@
+{
+  "name": "halloween-upload-handler",
+  "version": "1.0.0",
+  "description": "Anonymous video upload handler for Halloween event",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.3.0",
+    "@google-cloud/storage": "^7.7.0"
+  }
+}
